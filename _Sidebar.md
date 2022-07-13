@@ -1,5 +1,6 @@
 ### Overview
 
+- [Home](wiki)
 - [Installation](installation)
 - [Getting Started](getting-started)
 

@@ -2,6 +2,7 @@ Unit conversion from numerical to CGS can be found in the `subroutine unit` in [
 
 Quantity|Units
 |-----| :---: |
-|Mass (g)| 2e33 |
-|Distance (cm)| 1e9 |
-|Time (s)| 1e1 |
+|Mass [g]| 2e33 |
+|Distance [cm]| 1e9 |
+|Temperature [K]| 1e9 |
+|Time [s]| 1e1 |

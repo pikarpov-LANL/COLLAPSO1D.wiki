@@ -83,3 +83,55 @@ Lastly, clean up everything:
 ```shell
 make clean
 ```
+
+---
+### Setup Parameters
+
+```
+<Input File>
+Data
+<Output File>
+Out_removepk
+<Input PyTorch Model>
+traced_model.pt
+<Input Grid Size to interpolate for PyTorch Model>
+200
+<Dump # to read>
+1
+<Dump time intervals [s]>
+1.d-3
+<Max time [s]>
+0.225
+<Artifiicqial Viscocity #1>
+1.0
+<Artificial Viscocity #2>
+.25
+<External Force (not default)>
+1
+<EoS option>
+4
+<If > 1, include core mass>
+2.d0
+<delp (not default)>
+1.d-5
+<Number of steps per luminosity output>
+1
+<Damping Term>
+0.01
+<Damping zones below this number>
+1
+<Flux limiter option>
+1
+<Capture rate option>
+1
+<Changing the nuclear potential energy (don't touch!)>
+1.0
+<yefact (not used)>
+1.0
+```
+
+EOS options:
+
+1. eospg - perfect gas equation of state
+2. eospgr - equation of state that includes gas and radiation pressure
+3. eos3 - Ocean eos assuming NSE, also calls swesty-lattimer eos below rhoswe

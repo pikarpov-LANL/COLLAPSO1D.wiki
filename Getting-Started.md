@@ -142,4 +142,5 @@ traced_model.pt
 
 * `1` - uses eospg - perfect gas equation of state
 * `2` - uses eospgr - equation of state that includes gas and radiation pressure
-* `3` or `4` - uses eos3 - Ocean eos assuming NSE, also calls swesty-lattimer eos below rhoswe
+* `3` - uses eos3 - Ocean eos assuming NSE and Swesty-Lattimer eos below `rhoswe`. Switches back to the internal energy variable of state.
+* `4` - uses eos3 - Ocean eos assuming NSE and Swesty-Lattimer eos below `rhoswe`

@@ -130,8 +130,16 @@ traced_model.pt
 1.0
 ```
 
-EOS options:
+---
 
-1. eospg - perfect gas equation of state
-2. eospgr - equation of state that includes gas and radiation pressure
-3. eos3 - Ocean eos assuming NSE, also calls swesty-lattimer eos below rhoswe
+### Extra options
+#### Input PyTorch Model
+
+* `None` - sets turbulent pressure to 0 and doesn't use any ML subroutines
+* `ModelName.pt` - uses ML subroutines (model name can be anything)
+
+#### EOS options
+
+* `1` - uses eospg - perfect gas equation of state
+* `2` - uses eospgr - equation of state that includes gas and radiation pressure
+* `3` or `4` - uses eos3 - Ocean eos assuming NSE, also calls swesty-lattimer eos below rhoswe
